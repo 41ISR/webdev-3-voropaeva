@@ -40,3 +40,77 @@
 .read-the-docs {
   color: #888;
 }
+
+.movie-list-block {
+  background-color: rgb(88, 114, 113);
+  margin: 5%;
+  border-radius: 10%;
+  font-weight: bold;
+  padding: 10px 20px 10px;
+  
+}
+
+.movie-list-block p {
+  text-align: left;
+  color: rgb(34, 47, 49);
+  font-size: large;
+  border-bottom: rgb(34, 47, 49) 2px solid;
+}
+
+.movie-list-block p span{
+  color: rgb(34, 47, 49);
+  font-size: large;
+}
+
+.button {
+  text-align: center;
+  font-size: medium;
+  color: #8dfad0aa;
+  border-color: #8dfad0aa;
+  border-width: 2px;
+}
+
+
+.input {
+  color: rgb(29, 41, 43);
+  font-size: large;
+  background-color: rgb(88, 114, 113);
+   padding: 10px 20px 10px;
+  font-weight: bold;
+ border-radius: 10%;
+
+}
+
+.input .txt {
+   text-align: left;
+}
+
+.text {
+  height: 30px;
+  color: #8dfad0aa;
+  border-radius: 30px;
+  font-size: large;
+  border-color: #8dfad0aa;
+  border-width: 2px;
+}
+
+.genre , .genre_filter {
+    font-size: large;
+    height: 30px;
+    border-radius: 30px;
+    padding-left: 5px;
+    border-color: #8dfad0aa;
+    color: #8dfad0aa;
+    border-width: 2px;
+}
+
+.filtre {
+  padding-top: 5%;
+  
+  span {
+    font-size: large;
+     color: #8dfad0aa;
+     font-weight: bold;
+  }
+}
+
